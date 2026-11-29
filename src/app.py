@@ -13,7 +13,7 @@ st.caption("Fuente: INEI, Índice Nacional del Flujo Vehicular (base 2007 = 100)
 RUTA = "data/indice_flujo_vehicular.csv"
 nombres = {"total": "Total", "pesados": "Vehículos pesados", "ligeros": "Vehículos ligeros"}
 serie_id = st.sidebar.selectbox("Serie", list(nombres), format_func=nombres.get)
-modelo = st.sidebar.selectbox("Modelo", MODELOS, index=len(MODELOS) - 2)
+modelo = st.sidebar.selectbox("Modelo", MODELOS, index=MODELOS.index("SARIMA"))
 horizonte = st.sidebar.slider("Meses a pronosticar", 1, 12, 6)
 archivo = st.sidebar.file_uploader("Actualizar datos (CSV: fecha,total,pesados,ligeros)", type="csv")
 
